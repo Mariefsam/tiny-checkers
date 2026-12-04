@@ -1,6 +1,6 @@
-[![tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Mariefsam/checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Mariefsam/checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Mariefsam/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Mariefsam/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 # Checkers engine in 4 KB of Python
 
@@ -34,5 +34,3 @@ Practice results (grade-local, driver process, Python 3.12.3 locally, 4 Dec 2026
 - `main.py` is 4,026 bytes (cap 4,096); whole repo under 8,192 bytes, no file over 4,096.
 - No network except the env, no model calls, no clock or unseeded randomness.
 - `.makefun/owner.json` carries the payout wallet; replace its placeholder before submitting.
-
-> NOTE: replace `Mariefsam` in the badge URLs above with the real GitHub owner when the repo is created.
